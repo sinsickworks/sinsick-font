@@ -1,5 +1,7 @@
 # 신식수공업체 · Sinsick Works
 
+[신식수공업체 공식 페이지](https://sinsickworks.com/font/)에서 직접 쓴 문장의 굵기를 바꾸고, [본판 공식 페이지](https://sinsickworks.com/font/bonpan/)에서 같은 글자의 획을 겹쳐 볼 수 있습니다. 두 서체의 원본과 검증값은 이 저장소의 [최신 릴리스](https://github.com/sinsickworks/sinsick-font/releases/latest)에 있습니다.
+
 | 글꼴 | 굵기 | 견본 | 내려받기 |
 | --- | --- | --- | --- |
 | **신식수공업체 본판** · 공개 시험판 0.104 | Black 900 | [본판 써 보기](https://sinsickworks.github.io/sinsick-font/bonpan/) | [본판 ZIP](https://github.com/sinsickworks/sinsick-font/releases/latest/download/SinsickWorksBonpan.zip) |
