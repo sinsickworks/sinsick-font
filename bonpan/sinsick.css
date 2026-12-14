@@ -1,0 +1,16 @@
+@font-face {
+  font-family: "Sinsick Works Bonpan";
+  src: url("./fonts/SinsickWorksBonpan-Black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.sinsick-bonpan {
+  font-family: "Sinsick Works Bonpan", "Malgun Gothic", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+  font-synthesis: none;
+  letter-spacing: 0;
+  line-height: 1.15;
+}

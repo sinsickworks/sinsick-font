@@ -48,6 +48,12 @@ nav a,.foot .external{padding:10px 0}
 .external{display:inline-flex;gap:.32em;font-weight:650;letter-spacing:-.024em}
 .external .icon{width:.9em;height:.9em;stroke-width:2.55}
 .hero{display:grid;grid-template-columns:54% 46%;border-bottom:var(--border)}
+.bonpan-link{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--rule);font:740 clamp(15px,1.22vw,19px)/1.45 var(--font)}
+.bonpan-link span{display:inline-flex;align-items:center;gap:.7em}
+.bonpan-link small{color:var(--red);font:650 13px/1.45 var(--body);letter-spacing:0}
+.bonpan-link:hover{color:var(--red)}
+@media(max-width:570px){.bonpan-link small{font-size:11px}.bonpan-link small em{display:none}.bonpan-link{font-size:14px}.bonpan-link span{gap:.45em}}
+@media print{.bonpan-link{display:none}}
 .intro{position:relative;display:flex;align-items:flex-start;flex-direction:column;justify-content:center;padding:clamp(42px,4.9vw,88px) 0 clamp(42px,4.4vw,70px)}
 .edition{gap:.75em;color:var(--red);font-weight:700;font-size:clamp(14px,1.08vw,17px)}
 .number{font:800 1em/1.1 var(--font);letter-spacing:0;border:1.5px solid;padding:.31em .5em .28em}
@@ -282,6 +288,7 @@ pre{font:14px/1.65 ui-monospace,monospace;border:1px solid var(--rule);overflow:
   </nav>
 </header>
 <main class="wrap">
+  <a href="bonpan/" class="bonpan-link"><span>신식수공업체 본판 <small><em style="font-style:normal">공개 시험판 </em>0.103</small></span><span>본판 써 보기 <svg aria-hidden="true" class="icon"><use href="#right"/></svg></span></a>
   <section class="hero" aria-labelledby="title">
     <div class="intro">
       <div class="edition"><span class="number" lang="en">No. 02</span><span>신식수공업 글꼴 견본</span></div>
