@@ -1,0 +1,9 @@
+/* 신식수공업체 · Sinsick Works 1.0
+   https://github.com/sinsickworks/sinsick-font/blob/main/LICENSE.txt */
+@font-face {
+  font-family: "Sinsick Works";
+  src: url("./SinsickWorks-Variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+}
