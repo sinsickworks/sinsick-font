@@ -2,7 +2,7 @@
 
 | 글꼴 | 굵기 | 견본 | 내려받기 |
 | --- | --- | --- | --- |
-| **신식수공업체 본판** · 공개 시험판 0.103 | Black 900 | [본판 써 보기](https://sinsickworks.github.io/sinsick-font/bonpan/) | [본판 ZIP](https://github.com/sinsickworks/sinsick-font/releases/download/bonpan-v0.103/SinsickWorksBonpan-0.103.zip) |
+| **신식수공업체 본판** · 공개 시험판 0.103 | Black 900 | [본판 써 보기](https://sinsickworks.github.io/sinsick-font/bonpan/) | [본판 ZIP](https://github.com/sinsickworks/sinsick-font/releases/latest/download/SinsickWorksBonpan.zip) |
 | **신식수공업체** · 1.0 | 고정 3종과 가변 400–900 | [굵기 조절하기](https://sinsickworks.github.io/sinsick-font/) | [1.0 ZIP](https://github.com/sinsickworks/sinsick-font/releases/download/v1.0.0/SinsickWorks.zip) |
 
 ## 신식수공업체 본판 · Sinsick Works Bonpan
@@ -11,7 +11,7 @@
 
 **본판**은 신식수공업 로고의 다섯 글자를 그대로 담은 제목용 서체입니다. ‘봉’과 ‘봄’에서는 ㅂ과 ㅗ를 이었습니다. ‘각’과 ‘국’의 받침 ㄱ에는 로고의 ‘식’처럼 작은 틈을 냈습니다.
 
-현대 한글 11,172자, 한자 83자, 자모, 영문, 숫자, 기호 등 총 11,985자를 지원합니다. [본판 ZIP](https://github.com/sinsickworks/sinsick-font/releases/download/bonpan-v0.103/SinsickWorksBonpan-0.103.zip)을 풀고 TTF와 OTF 중 한 형식을 설치하세요. 앱에서 **신식수공업체 본판** 또는 **Sinsick Works Bonpan**을 선택하세요. 기존 1.0과 함께 설치할 수 있습니다.
+현대 한글 11,172자, 한자 83자, 자모, 영문, 숫자, 기호 등 총 11,985자를 지원합니다. [본판 ZIP](https://github.com/sinsickworks/sinsick-font/releases/latest/download/SinsickWorksBonpan.zip)을 풀고 TTF와 OTF 중 한 형식을 설치하세요. 앱에서 **신식수공업체 본판** 또는 **Sinsick Works Bonpan**을 선택하세요. 기존 1.0과 함께 설치할 수 있습니다.
 
 웹에서는 `bonpan/sinsick.css`와 `bonpan/fonts/`를 함께 옮겨 쓰세요.
 
@@ -20,7 +20,22 @@
 <h1 class="sinsick-bonpan">신식수공업</h1>
 ```
 
-[본판 개별 파일과 검증값](https://github.com/sinsickworks/sinsick-font/releases/tag/bonpan-v0.103) · [본판 설치 안내](bonpan/README.txt) · [본판 사용 조건](bonpan/LICENSE.txt)
+[본판 개별 파일과 검증값](https://github.com/sinsickworks/sinsick-font/releases/latest) · [본판 설치 안내](bonpan/README.txt) · [본판 사용 조건](bonpan/LICENSE.txt)
+
+### 최신 본판 가져오기
+
+배포 묶음의 버전과 글꼴 파일의 버전은 따로 관리합니다. `latest`는 두 서체를 함께 담은 최신 공개 묶음을 가리킵니다. 시험용으로만 올린 사전 릴리스는 건너뜁니다.
+
+| 용도 | 고정 주소 |
+| --- | --- |
+| 본판 ZIP | [SinsickWorksBonpan.zip](https://github.com/sinsickworks/sinsick-font/releases/latest/download/SinsickWorksBonpan.zip) |
+| 서버에서 최신 웹폰트 내려받기 | [SinsickWorksBonpan-Black.woff2](https://github.com/sinsickworks/sinsick-font/releases/latest/download/SinsickWorksBonpan-Black.woff2) |
+| 서버에서 버전과 SHA-256 확인 | [bonpan.json](https://github.com/sinsickworks/sinsick-font/releases/latest/download/bonpan.json) |
+| 웹 브라우저에서 버전 확인 | [bonpan/latest.json](https://sinsickworks.github.io/sinsick-font/bonpan/latest.json) |
+
+브라우저에서 직접 불러올 때는 [웹폰트 CSS](https://sinsickworks.github.io/sinsick-font/bonpan/sinsick.css)를 연결하거나 JSON의 `woff2.url`을 사용하세요. URL에 파일별 검증값을 붙여 이전 버전과 구분합니다. GitHub Pages에는 배포와 캐시 갱신 시간이 걸릴 수 있습니다.
+
+서버에서는 `bonpan.json`의 `woff2.sha256`이 바뀌었을 때만 해당 `release` 태그의 `woff2.file`을 받고 크기와 SHA-256을 확인하세요. 특정 판을 계속 사용하려면 [본판 0.103](https://github.com/sinsickworks/sinsick-font/releases/tag/bonpan-v0.103)처럼 태그가 고정된 링크를 쓰세요.
 
 ## 신식수공업체 1.0 · Sinsick Works
 
@@ -81,6 +96,6 @@
 
 ---
 
-**Sinsick Works Bonpan** matches the five Hangul syllables of the SINSICK WORKS wordmark. [Try the Black weight](https://sinsickworks.github.io/sinsick-font/bonpan/) or [download the 0.103 preview](https://github.com/sinsickworks/sinsick-font/releases/download/bonpan-v0.103/SinsickWorksBonpan-0.103.zip). Free for personal and commercial use. Modification and redistribution of font files require prior permission.
+**Sinsick Works Bonpan** matches the five Hangul syllables of the SINSICK WORKS wordmark. [Try the Black weight](https://sinsickworks.github.io/sinsick-font/bonpan/) or [download the latest Bonpan ZIP](https://github.com/sinsickworks/sinsick-font/releases/latest/download/SinsickWorksBonpan.zip). Free for personal and commercial use. Modification and redistribution of font files require prior permission.
 
 **Sinsick Works** is a Korean display typeface with 11,172 modern Hangul syllables, three static weights and a variable weight axis from 400 to 900. [Download the family](https://github.com/sinsickworks/sinsick-font/releases/latest/download/SinsickWorks.zip) for free personal and commercial use. Please [contact us](mailto:maker@sinsickworks.com) for permission before modifying or redistributing font files.
