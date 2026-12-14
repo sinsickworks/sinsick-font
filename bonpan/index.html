@@ -9,9 +9,9 @@
 <meta name="description" content="신식수공업 로고의 다섯 글자를 그대로 담은 제목용 서체입니다. 문구를 입력해 보고 TTF, OTF, 웹폰트를 무료로 내려받으세요.">
 <meta name="theme-color" content="#f9f4e9">
 <meta property="og:title" content="신식수공업체 본판 · Black 900">
-<meta property="og:image" content="https://sinsickworks.github.io/sinsick-font/bonpan/specimen.png">
-<link rel="preload" href="fonts/SinsickWorksBonpan-Black.woff2?v=d5cc3e2a80578e67" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="sinsick.css?v=d5cc3e2a80578e67">
+<meta property="og:image" content="https://sinsickworks.github.io/sinsick-font/bonpan/specimen.png?v=0.105">
+<link rel="preload" href="fonts/SinsickWorksBonpan-Black.woff2?v=735d970530cf496c" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="sinsick.css?v=735d970530cf496c">
 <style>
 :root{--ink:#191714;--red:#b92514;--paper:#f9f4e9;--sub:#60584d;--rule:#bdb3a1;--face:"Sinsick Works Bonpan","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 *{box-sizing:border-box}
@@ -53,6 +53,11 @@ button[aria-pressed=true]{color:var(--paper);border-color:var(--ink);background:
 button:hover{border-color:var(--red);color:var(--red);background:transparent}
 #fit{border:0;padding:4px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
 #warning{color:var(--red);margin-bottom:16px}
+.revision{border-bottom:1px solid var(--ink);padding:18px 0}
+.revision summary{font-weight:700;cursor:pointer;line-height:2}
+.revision summary::marker,.revision summary:hover{color:var(--red)}
+.revision p{max-width:48em;margin:14px 0;color:var(--sub)}
+.revision img{display:block;width:100%;max-width:1000px;height:auto;margin:18px auto}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:6%;padding:clamp(36px,5vw,72px) 0;border-bottom:1px solid var(--ink)}
 .key{gap:15px;font-weight:700;margin-bottom:14px}
 .key b{color:var(--red);font:700 16px/1 Arial,sans-serif;letter-spacing:.02em}
@@ -85,14 +90,17 @@ footer{font-size:14px;flex-wrap:wrap;color:var(--sub)}
 <a class="button" href="https://github.com/sinsickworks/sinsick-font/releases/latest/download/SinsickWorksBonpan.zip" download>본판 다운로드 · ZIP<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v14M5.5 9.5 12 16l6.5-6.5M3 16v5h18v-5"/></svg></a>
 </section>
 <section class="sheet" aria-label="글꼴 직접 써 보기">
-<div class="line"><span>공개 시험판 &nbsp; 0.104</span><span>TTF &nbsp; OTF &nbsp; WOFF2</span></div>
-<p id="view">신식수공업</p>
+<div class="line"><span>공개 시험판 &nbsp; 0.105</span><span>TTF &nbsp; OTF &nbsp; WOFF2</span></div>
+<p id="view">신식수공업체 본판</p>
 <div class="controls">
-<div class="try"><label for="phrase">직접 입력</label><input id="phrase" value="신식수공업" placeholder="원하는 글자를 써 보세요" maxlength="80" autocomplete="off" spellcheck="false"></div>
+<div class="try"><label for="phrase">직접 입력</label><input id="phrase" value="신식수공업체 본판" placeholder="원하는 글자를 써 보세요" maxlength="80" autocomplete="off" spellcheck="false"></div>
 <div class="slider"><label for="size">크기</label><input id="size" type="range" min="24" max="320" value="128"><output for="size" id="pixels"></output><button type="button" id="fit">폭 맞춤</button></div>
 </div>
 <div class="examples" role="group" aria-label="예시 문구">
-<button type="button" aria-pressed="true">신식수공업</button>
+<button type="button" aria-pressed="true">신식수공업체 본판</button>
+<button type="button">서체 견본</button>
+<button type="button">활판 인쇄</button>
+<button type="button">신식수공업</button>
 <button type="button">각간낙난</button>
 <button type="button">신인 한산</button>
 <button type="button">고과괘괴</button>
@@ -106,6 +114,11 @@ footer{font-size:14px;flex-wrap:wrap;color:var(--sub)}
 </div>
 <p id="warning" role="status" hidden></p>
 </section>
+<details class="revision">
+<summary>0.105에서 다듬은 ‘체·본·판’ 비교하기</summary>
+<p>‘체’의 ㅊ은 ‘신’의 ㅅ처럼 두 발을 넓게 벌렸습니다. ㅔ의 짧은 획은 ㅊ의 가로획 아래로 내렸습니다. ‘본’에서는 ㅂ과 ㅗ를 이었고, ‘판’에서는 ㅍ 안쪽을 정사각형으로 그렸습니다. ‘본’과 ‘판’을 붙여 보면 두 받침 ㄴ 위에 같은 높이로 여백이 남습니다.</p>
+<a href="compare-0.105.png"><img src="compare-0.105.png" width="1320" height="1136" loading="lazy" alt="‘체·본·판’과 ‘신식수공업체 본판’을 이전 판 0.104와 새 판 0.105로 찍은 비교표 크게 보기"></a>
+</details>
 <section class="duo" aria-label="본판 글자의 특징">
 <div><div class="key"><b>01</b><h2>받침 ㄱ과 ㄴ의 균형</h2></div>
 <p class="example">각간낙난</p>
@@ -156,7 +169,7 @@ size.addEventListener('input',()=>{fitWidth=false;update()});
 el('fit').addEventListener('click',()=>{fitWidth=true;update()});
 window.addEventListener('resize',update);
 update();
-document.fonts.load('900 100px "Sinsick Works Bonpan"','신식수공업').then(data=>{
+document.fonts.load('900 100px "Sinsick Works Bonpan"',phrase.defaultValue).then(data=>{
  if(!data.length)throw new Error();
  update();
 }).catch(()=>{
