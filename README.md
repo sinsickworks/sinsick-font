@@ -4,16 +4,16 @@
 
 | 글꼴 | 굵기 | 견본 | 내려받기 |
 | --- | --- | --- | --- |
-| **신식수공업체 본판** · 공개 시험판 0.106 | Black 900 | [본판 써 보기](https://sinsickworks.github.io/sinsick-font/bonpan/) | [본판 ZIP](https://github.com/sinsickworks/sinsick-font/releases/latest/download/SinsickWorksBonpan.zip) |
+| **신식수공업체 본판** · 공개 시험판 0.107 | Black 900 | [본판 써 보기](https://sinsickworks.github.io/sinsick-font/bonpan/) | [본판 ZIP](https://github.com/sinsickworks/sinsick-font/releases/latest/download/SinsickWorksBonpan.zip) |
 | **신식수공업체** · 1.0 | 고정 3종과 가변 400–900 | [굵기 조절하기](https://sinsickworks.github.io/sinsick-font/) | [1.0 ZIP](https://github.com/sinsickworks/sinsick-font/releases/download/v1.0.0/SinsickWorks.zip) |
 
 ## 신식수공업체 본판 · Sinsick Works Bonpan
 
-[![신식수공업체 본판으로 찍은 서체 이름, 바밤 가감, 별빛 불빛](bonpan/specimen.png)](https://sinsickworks.github.io/sinsick-font/bonpan/)
+[![신식수공업체 본판으로 찍은 서체 이름, 바밤 가감, 별 밤 감](bonpan/specimen.png)](https://sinsickworks.github.io/sinsick-font/bonpan/)
 
 **본판**은 신식수공업 로고의 다섯 글자를 그대로 담은 제목용 서체입니다. ‘봉’과 ‘봄’에서는 ㅂ과 ㅗ를 이었습니다. ‘각’과 ‘국’의 받침 ㄱ에는 로고의 ‘식’처럼 작은 틈을 냈습니다.
 
-**0.106에서 달라진 점**　‘바·밤’과 ‘가·감’을 나란히 써 보세요. 받침이 붙어도 첫 자음의 윗선과 ㅏ의 위치가 유지됩니다. ‘발·별·불’에서는 ㄹ을 낮춰 ㅂ이 들어갈 자리를 넓혔습니다. ‘본’의 ㅗ는 길게 드러내고 ‘판’의 ㅍ과 ‘체’의 ㅔ는 두 기둥을 굵게 세웠습니다. 로고 다섯 글자와 전체 글자 폭은 그대로입니다. [수정 전후 비교](bonpan/compare-0.106.png)
+**0.107에서 달라진 점**　‘밤’의 ㅂ과 받침 ㅁ은 왼쪽 기둥이 나란히 서고, ㅏ와 ㅁ의 오른쪽 기둥도 한 줄에 놓입니다. ‘감’도 ㅏ 바로 아래에 ㅁ의 오른쪽 획을 맞췄습니다. ㅏ·ㅑ·ㅘ가 들어간 1,596자는 글자 폭이 0.1em 넓어졌습니다. 기존 문서에서는 줄바꿈을 확인하세요. ‘별’과 로고 다섯 글자는 그대로입니다. [수정 전후 비교](bonpan/compare-0.107.png)
 
 현대 한글 11,172자, 한자 83자, 자모, 영문, 숫자, 기호 등 총 11,985자를 지원합니다. [본판 ZIP](https://github.com/sinsickworks/sinsick-font/releases/latest/download/SinsickWorksBonpan.zip)을 풀고 TTF와 OTF 중 한 형식을 설치하세요. 앱에서 **신식수공업체 본판** 또는 **Sinsick Works Bonpan**을 선택하세요. 기존 1.0과 함께 설치할 수 있습니다.
 
@@ -39,7 +39,7 @@
 
 브라우저에서 직접 불러올 때는 [웹폰트 CSS](https://sinsickworks.github.io/sinsick-font/bonpan/sinsick.css)를 연결하거나 JSON의 `woff2.url`을 사용하세요. URL에 파일별 검증값을 붙여 이전 버전과 구분합니다. GitHub Pages에는 배포와 캐시 갱신 시간이 걸릴 수 있습니다.
 
-서버에서는 `bonpan.json`의 `woff2.sha256`이 바뀌었을 때만 해당 `release` 태그의 `woff2.file`을 받고 크기와 SHA-256을 확인하세요. 특정 판을 계속 사용하려면 [본판 0.106](https://github.com/sinsickworks/sinsick-font/releases/tag/bonpan-v0.106), [본판 0.105](https://github.com/sinsickworks/sinsick-font/releases/tag/bonpan-v0.105), [본판 0.104](https://github.com/sinsickworks/sinsick-font/releases/tag/bonpan-v0.104), [본판 0.103](https://github.com/sinsickworks/sinsick-font/releases/tag/bonpan-v0.103)처럼 태그가 고정된 링크를 쓰세요.
+서버에서는 `bonpan.json`의 `woff2.sha256`이 바뀌었을 때만 해당 `release` 태그의 `woff2.file`을 받고 크기와 SHA-256을 확인하세요. 특정 판을 계속 사용하려면 [본판 0.107](https://github.com/sinsickworks/sinsick-font/releases/tag/bonpan-v0.107), [본판 0.106](https://github.com/sinsickworks/sinsick-font/releases/tag/bonpan-v0.106), [본판 0.105](https://github.com/sinsickworks/sinsick-font/releases/tag/bonpan-v0.105), [본판 0.104](https://github.com/sinsickworks/sinsick-font/releases/tag/bonpan-v0.104), [본판 0.103](https://github.com/sinsickworks/sinsick-font/releases/tag/bonpan-v0.103)처럼 태그가 고정된 링크를 쓰세요.
 
 ## 신식수공업체 1.0 · Sinsick Works
 
