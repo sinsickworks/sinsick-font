@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "release": "v1.1.2",
+  "release": "v1.1.3",
   "family": "Sinsick Works Bonpan",
-  "version": "0.105",
+  "version": "0.106",
   "weight": 900,
   "woff2": {
     "file": "SinsickWorksBonpan-Black.woff2",
-    "bytes": 115692,
-    "sha256": "735d970530cf496c0d50b089539843dd9c0f33bd75a742b8e7bd48c52a24f03e",
-    "url": "https://sinsickworks.github.io/sinsick-font/bonpan/fonts/SinsickWorksBonpan-Black.woff2?v=735d970530cf496c"
+    "bytes": 110228,
+    "sha256": "8094f5ddcc6ae69eb337f087801b102ab728935c49207796c6248400d2a6f3df",
+    "url": "https://sinsickworks.github.io/sinsick-font/bonpan/fonts/SinsickWorksBonpan-Black.woff2?v=8094f5ddcc6ae69e"
   },
-  "zip": "https://github.com/sinsickworks/sinsick-font/releases/download/v1.1.2/SinsickWorksBonpan.zip"
+  "zip": "https://github.com/sinsickworks/sinsick-font/releases/download/v1.1.3/SinsickWorksBonpan.zip"
 }
